@@ -1,0 +1,19 @@
+# Secrets
+.env
+*.env
+openwebui.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Regenerated data
+bugbounty-knowledge/
+hacktricks*/
+PayloadsAllTheThings/
+CheatSheetSeries/
+
+# OS
+.DS_Store
+Thumbs.db
